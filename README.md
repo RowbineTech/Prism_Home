@@ -20,11 +20,12 @@
 ## Highlights
 
 - **Obsidian Liquid Glass UI:** Full-bleed TMDB Hero showcase, smoked Apple TV-style app dock, unified Top Bar (`Profile`, `Recommendations`, `Movies`, `TV Shows`, `Seasonal`, `My List`, `Search`, `Voice`), and `24dp` frosted glass modals.
-- **Unified Per-Profile Watchlist (`My List`):** Save movies and series per profile directly from Title Details, with automatic **2-way Beacon sync** when **Nuvio Prism (`prism.5+`)** is installed.
-- **Continue Watching & Streaming Hubs:** Combines Android TV Watch Next channels with Nuvio Continue Watching (with Android TV app banner eyebrows), plus curated **Netflix**, **Prime Video**, **Disney+**, **Apple TV+**, **Paramount+**, **HBO Max**, **Hulu**, **Quick Watch (`<90m`)**, and **Kids UK Top 10** rails.
-- **Rich Title & Person Details:** Compact obsidian modal with white rounded TMDB **Studio/Network logo pills**, inline **Franchise** jumps, 4-portrait **Top Cast** (tappable for actor/director filmographies), and **More Like This** recommendations.
-- **Multi-Profile & Strict Kids Mode:** Cold-boot Profile Picker (`Who's watching?`) and Left Profile Drawer with per-profile docks, watchlists, accent tinting, seasonal avatar hats, and strict kid-safe content filtering.
-- **Control Center, Quick Switch & Self-Updater:** Quick-access Sleep, Wi-Fi, Audio, Sleep Timer, **Quick Switch** (Recent Apps & renameable HDMI inputs), System Health diagnostics, JSON Settings Export/Import, and in-app **Check for updates** via GitHub Releases.
+- **Unified Per-Profile Watchlist (`My List`):** Save movies and series per profile directly from Title Details, with automatic **2-way Beacon sync** when **Nuvio Prism (`prism.6+`)** is installed.
+- **Continue Watching & Streaming Hubs:** Combines Android TV Watch Next channels with Nuvio Continue Watching, plus curated streaming and mood shelves.
+- **Rich Title & Person Details:** Compact obsidian modal with TMDB **Studio/Network logo pills**, inline **Franchise** jumps, tappable **Top Cast**, and **More Like This** recommendations.
+- **Scout Recommendations:** Profile-aware Scout Hero and Recommendations with live refresh synchronization and fallback cache healing.
+- **Multi-Profile & Strict Kids Mode:** Cold-boot Profile Picker, per-profile docks and watchlists, avatar customization, seasonal hats, and strict kid-safe content filtering.
+- **Control Center, Quick Switch & Self-Updater:** Quick Sleep, Wi-Fi, Audio, Sleep Timer, Recent Apps and HDMI inputs, System Health, settings backup, and in-app GitHub updates.
 
 ---
 
@@ -34,7 +35,7 @@
 2. Launch **Prism Home** and complete the optional first-run setup:
    - **TMDB API Key *(optional)*:** Add your free TMDB key in **Settings → Accounts & Apps** for live Hero artwork, cast, trailers, and collections.
    - **Fast Home Return *(optional)*:** Enable **Fast Home return** (Accessibility Service) and **Continue Watching access** (Notification Listener) in **Settings → System & Backup** for instant Home-key return and Now Playing controls.
-   - **Nuvio Prism *(optional)*:** Install [**Nuvio Prism**](https://github.com/RowbineTech/Nuvio_Prism) (`prism.5+`) for profile, collection, Continue Watching, and 2-way `My List` sync.
+   - **Nuvio Prism *(optional)*:** Install [**Nuvio Prism**](https://github.com/RowbineTech/Nuvio_Prism) (`prism.6+`) for profiles, Scout/Continue Watching content, collections, and 2-way `My List` sync.
 
 > [!TIP]
 > **Stay updated from your couch:** After installing, go to **Settings → System & Backup → Check for updates** to download and install future Prism Home releases directly on your TV without needing a PC or ADB.
@@ -43,14 +44,14 @@
 
 ## Prism Ecosystem
 
-Prism Home works great standalone as a clean Android TV launcher, and unlocks deeper sync when paired with [**Nuvio Prism**](https://github.com/RowbineTech/Nuvio_Prism) via the local Beacon ContentProvider bridge:
+Prism Home works standalone as an Android TV launcher and adds deeper local sync when paired with [**Nuvio Prism**](https://github.com/RowbineTech/Nuvio_Prism):
 
 | Capability | Prism Home (Standalone) | Prism Home + Nuvio Prism |
 | :--- | :---: | :---: |
 | Liquid Glass Home, Dock, Search & Quick Switch | ✅ | ✅ |
 | TMDB Hero, Cast, Studio Pills & Mood Shelves | ✅ | ✅ |
 | Local Profiles & Strict Kids Mode | ✅ | ✅ Synced profiles & avatars |
-| Continue Watching | Android TV Watch Next | Watch Next + Nuvio CW |
+| Scout & Continue Watching | Android TV Watch Next | Nuvio Scout + Watch Next + Nuvio CW |
 | Watchlist (`My List`) | Local per profile | 2-way synced with Nuvio Library |
 | Custom Collections | TMDB & Streaming Hubs | + Nuvio Collection Folders |
 
@@ -59,5 +60,6 @@ Prism Home works great standalone as a clean Android TV launcher, and unlocks de
 ## Credits & License
 
 - **Package ID:** `com.rowbinetech.prismhome`
+- **Latest public release:** [RowbineTech/Prism_Home](https://github.com/RowbineTech/Prism_Home/releases/latest)
 - **Upstream:** Forked from [GlassOS+](https://github.com/Snowflake-27/glassos-plus) (originally [GlassOS by AbhishekKaisar](https://github.com/AbhishekKaisar/glassos-tv)).
 - **License:** [GNU GPL v3](LICENSE)
